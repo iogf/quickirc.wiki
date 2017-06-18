@@ -4,7 +4,7 @@
 from untwisted.network import xmap, Spin, core
 from untwisted.iostd import CLOSE, LOAD, CONNECT, CONNECT_ERR, Stdout, Stdin, Client, lose
 from untwisted.splits import Terminator, logcon
-from untwisted.plugins.irc import Irc, send_cmd, send_msg
+from quickirc import Irc, send_cmd, send_msg
 from socket import *
 
 class FunBot(object):
@@ -152,14 +152,14 @@ The lines below are responsible by doing the basic imports.
 from untwisted.network import xmap, Spin, core
 from untwisted.iostd import CLOSE, LOAD, CONNECT, CONNECT_ERR, Stdout, Stdin, Client, lose
 from untwisted.splits import Terminator, logcon
-from untwisted.plugins.irc import Irc, send_cmd, send_msg
+from quickirc import Irc, send_cmd, send_msg
 from socket import *
 ~~~
 
 Notice the import:
 
 ~~~python
-from untwisted.plugins.irc import Irc, send_cmd, send_msg
+from quickirc import Irc, send_cmd, send_msg
 
 ~~~
 
